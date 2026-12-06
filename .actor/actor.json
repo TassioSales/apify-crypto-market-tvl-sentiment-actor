@@ -1,0 +1,17 @@
+{
+  "actorSpecification": 1,
+  "name": "crypto-market-tvl-sentiment-scraper",
+  "title": "Crypto Fear & Greed, Global Market & DeFi Chains TVL Scraper",
+  "description": "Extract Crypto Fear & Greed sentiment history, global crypto market cap / BTC dominance / 24h volume, and top DeFi blockchains ranked by Total Value Locked (TVL USD) — zero API keys or proxies required.",
+  "version": "1.0",
+  "buildTag": "latest",
+  "meta": {
+    "templateId": "python-start"
+  },
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "dockerfile": "../Dockerfile"
+}

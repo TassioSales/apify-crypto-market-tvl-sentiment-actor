@@ -1,0 +1,30 @@
+{
+  "title": "Crypto Market, Sentiment & DeFi TVL Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "fngDays": {
+      "title": "Fear & Greed History Days",
+      "type": "integer",
+      "description": "Number of recent days to retrieve from the Crypto Fear & Greed Index (1 to 90).",
+      "default": 7,
+      "minimum": 1,
+      "maximum": 90
+    },
+    "topChains": {
+      "title": "Top DeFi Chains by TVL",
+      "type": "integer",
+      "description": "Number of top blockchains ranked by Total Value Locked (TVL USD) to include.",
+      "default": 20,
+      "minimum": 1,
+      "maximum": 100
+    },
+    "includeGlobalMarket": {
+      "title": "Include Global Crypto Market Snapshot",
+      "type": "boolean",
+      "description": "When enabled, fetches global crypto market cap, 24h volume, and BTC dominance.",
+      "editor": "checkbox",
+      "default": true
+    }
+  }
+}

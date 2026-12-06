@@ -1,0 +1,34 @@
+{
+  "actorSpecification": 1,
+  "fields": {},
+  "views": {
+    "overview": {
+      "title": "Crypto Sentiment & DeFi TVL Overview",
+      "transformation": {
+        "fields": [
+          "record_type",
+          "name",
+          "symbol",
+          "value",
+          "classification",
+          "tvl_usd",
+          "tvl_share_pct",
+          "source_url"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "record_type": { "label": "Type", "format": "text" },
+          "name": { "label": "Asset / Chain / Metric", "format": "text" },
+          "symbol": { "label": "Symbol", "format": "text" },
+          "value": { "label": "Score / Cap USD", "format": "number" },
+          "classification": { "label": "Label / Rank", "format": "text" },
+          "tvl_usd": { "label": "TVL (USD)", "format": "number" },
+          "tvl_share_pct": { "label": "TVL Share (%)", "format": "number" },
+          "source_url": { "label": "API Source", "format": "link" }
+        }
+      }
+    }
+  }
+}
